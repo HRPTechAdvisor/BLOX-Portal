@@ -6,7 +6,7 @@ const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-perform
 const camera=new T.PerspectiveCamera(65,innerWidth/innerHeight,.8,180);scene.add(new T.HemisphereLight(0xffffff,0x667a59,2));const sun=new T.DirectionalLight(0xffedcc,2);sun.position.set(20,35,15);scene.add(sun);
 function mesh(g,c,x,y,z,p=scene){const m=new T.Mesh(g,new T.MeshStandardMaterial({color:c,flatShading:true}));m.position.set(x,y,z);p.add(m);return m}
 function box(w,h,d,c,x,y,z,p){return mesh(new T.BoxGeometry(w,h,d),c,x,y,z,p)}
-const sea=mesh(new T.PlaneGeometry(400,400),0x147ebd,0,-1.5,0);sea.rotation.x=-Math.PI/2;const landGeo=new T.CylinderGeometry(43,40,2,64);const land=new T.Mesh(landGeo,[new T.MeshStandardMaterial({color:0xe6c18b}),new T.MeshStandardMaterial({color:0x69b46d}),new T.MeshStandardMaterial({color:0xe6c18b})]);land.position.y=-1;scene.add(land);
+const sea=mesh(new T.PlaneGeometry(400,400),0x147ebd,0,-1.5,0);sea.rotation.x=-Math.PI/2;const landGeo=new T.CylinderGeometry(43,40,2,64);const land=new T.Mesh(landGeo,[new T.MeshStandardMaterial({color:0xe6c18b}),new T.MeshStandardMaterial({color:0x72c84d}),new T.MeshStandardMaterial({color:0xe6c18b})]);land.position.y=-1;scene.add(land);
 for(let i=0;i<18;i++){let a=i*2.399,x=Math.cos(a)*34,z=Math.sin(a)*34;mesh(new T.CylinderGeometry(.25,.45,4,7),0x8b6445,x,2,z);mesh(new T.IcosahedronGeometry(2.4,0),0x31885c,x,4.8,z)}
 for(let i=0;i<4;i++){let x=-12+i*8;box(5,4,5,0xf1d6ac,x,2,-19);let roof=mesh(new T.ConeGeometry(4,2,4),0xb45447,x,5,-19);roof.rotation.y=Math.PI/4;box(1.3,2,.12,0x694834,x,1,-16.45)}
 box(5,.3,15,0xa17b50,0,.25,39);
