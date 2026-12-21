@@ -2,7 +2,7 @@
 import * as T from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 const $=id=>document.getElementById(id);
 const scene=new T.Scene();scene.background=new T.Color(0x9de4ff);scene.fog=new T.Fog(0x9de4ff,85,170);
-const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1));renderer.setSize(innerWidth,innerHeight);document.body.prepend(renderer.domElement);
+const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.35;renderer.outputColorSpace=T.SRGBColorSpace;renderer.setPixelRatio(Math.min(devicePixelRatio,1));renderer.setSize(innerWidth,innerHeight);document.body.prepend(renderer.domElement);
 const camera=new T.PerspectiveCamera(65,innerWidth/innerHeight,.8,180);scene.add(new T.HemisphereLight(0xffffff,0x667a59,2));const sun=new T.DirectionalLight(0xffedcc,2);sun.position.set(20,35,15);scene.add(sun);
 function mesh(g,c,x,y,z,p=scene){const m=new T.Mesh(g,new T.MeshStandardMaterial({color:c,flatShading:true}));m.position.set(x,y,z);p.add(m);return m}
 function box(w,h,d,c,x,y,z,p){return mesh(new T.BoxGeometry(w,h,d),c,x,y,z,p)}
