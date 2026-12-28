@@ -1,0 +1,78 @@
+{
+  "collection": "HRP Asset Foundry 02",
+  "version": "2.0.0",
+  "units": "meters",
+  "coordinate_system": "glTF Y-up",
+  "assets": [
+    {
+      "id": "vanguard_scout",
+      "name": "Vanguard scout",
+      "category": "character",
+      "file": "models/vanguard_scout.glb",
+      "triangles": 6212,
+      "components": 38,
+      "meters": [
+        1.411,
+        0.69,
+        1.91
+      ],
+      "bytes": 274536
+    },
+    {
+      "id": "ion_hoverboard",
+      "name": "Ion hoverboard",
+      "category": "vehicle",
+      "file": "models/ion_hoverboard.glb",
+      "triangles": 1488,
+      "components": 12,
+      "meters": [
+        0.68,
+        1.75,
+        0.296
+      ],
+      "bytes": 78024
+    },
+    {
+      "id": "rift_crystal_shrine",
+      "name": "Rift crystal shrine",
+      "category": "environment",
+      "file": "models/rift_crystal_shrine.glb",
+      "triangles": 3876,
+      "components": 21,
+      "meters": [
+        1.818,
+        1.818,
+        1.762
+      ],
+      "bytes": 163612
+    },
+    {
+      "id": "abyss_submersible",
+      "name": "Abyss submersible",
+      "category": "vehicle",
+      "file": "models/abyss_submersible.glb",
+      "triangles": 3900,
+      "components": 19,
+      "meters": [
+        2.38,
+        3.27,
+        1.685
+      ],
+      "bytes": 180012
+    },
+    {
+      "id": "salvage_case",
+      "name": "Salvage case",
+      "category": "prop",
+      "file": "models/salvage_case.glb",
+      "triangles": 1400,
+      "components": 10,
+      "meters": [
+        1.08,
+        0.88,
+        0.695
+      ],
+      "bytes": 66824
+    }
+  ]
+}
