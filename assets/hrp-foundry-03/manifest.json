@@ -1,0 +1,76 @@
+{
+  "collection": "HRP Asset Foundry 03",
+  "version": "3.0.0",
+  "units": "meters",
+  "coordinate_system": "glTF Y-up",
+  "assets": [
+    {
+      "id": "nova_ranger",
+      "name": "Nova Ranger",
+      "category": "character",
+      "file": "models/nova_ranger.glb",
+      "triangles": 12860,
+      "components": 89,
+      "meters": [
+        1.096,
+        0.608,
+        1.879
+      ],
+      "bytes": 803608,
+      "animation_clips": [
+        "Nova_Walk"
+      ],
+      "skeletal": true
+    },
+    {
+      "id": "abyss_manta",
+      "name": "Abyss Manta",
+      "category": "wildlife",
+      "file": "models/abyss_manta.glb",
+      "triangles": 5156,
+      "components": 33,
+      "meters": [
+        2.739,
+        2.628,
+        0.539
+      ],
+      "bytes": 226148,
+      "animation_clips": [],
+      "skeletal": false
+    },
+    {
+      "id": "reef_gateway",
+      "name": "Reef Gateway",
+      "category": "environment",
+      "file": "models/reef_gateway.glb",
+      "triangles": 8884,
+      "components": 61,
+      "meters": [
+        2.982,
+        3.079,
+        3.02
+      ],
+      "bytes": 395836,
+      "animation_clips": [],
+      "skeletal": false
+    },
+    {
+      "id": "kepler_drone",
+      "name": "Kepler Drone",
+      "category": "vehicle",
+      "file": "models/kepler_drone.glb",
+      "triangles": 6060,
+      "components": 31,
+      "meters": [
+        2.276,
+        1.716,
+        0.882
+      ],
+      "bytes": 292712,
+      "animation_clips": [
+        "Rotor_Spin"
+      ],
+      "skeletal": false
+    }
+  ]
+}
